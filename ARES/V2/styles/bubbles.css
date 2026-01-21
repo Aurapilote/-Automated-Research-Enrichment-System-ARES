@@ -1,0 +1,27 @@
+.bubble-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.stExpander {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border-radius: 15px !important;
+    border: none !important;
+}
+
+.stExpander > div:first-child {
+    color: white !important;
+    font-weight: bold !important;
+}
+
+.stExpander > div:first-child:hover {
+    background: rgba(255,255,255,0.1) !important;
+}
+
+.stExpander [data-testid="stExpanderDetails"] {
+    background: white !important;
+    border-radius: 0 0 15px 15px !important;
+    color: #333 !important;
+}
